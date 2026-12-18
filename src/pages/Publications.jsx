@@ -14,14 +14,15 @@ function Publications() {
         <div className="container">
           <details className="issue-section release-dropdown" open>
             <summary>Volume II, Issue I (Fall 2026)</summary>
-            <div className="issue-header"><p>Coming soon</p></div>
+            <div className="issue-header"><p>Published December 18, 2026</p></div>
             <div className="inaugural-message">
               <p>We are proud to present Volume II, Issue I of Audi Alteram Partem: Journal of Law, Science, and Society. As we begin our second year of publication, we continue our commitment to showcasing interdisciplinary scholarship at the intersection of law, science, and society. In this issue, our contributors explore a diverse range of topics, from mortgage lending and constitutional privacy to racial inequality, criminal justice, and the role of artificial intelligence in education. Together, these seven papers reflect the breadth of student research across disciplines.</p>
               <p>We invite you to engage with this issue and to share any thoughts or feedback with us at <a href="mailto:aap.journal.edu@gmail.com">aap.journal.edu@gmail.com</a>. Thank you for reading!</p>
             </div>
             <div className="download-section">
               <div className="download-content">
-                <div className="download-text"><h3>Volume II, Issue I</h3><p>The full issue will be available soon.</p></div>
+                <div className="download-text"><h3>Volume II, Issue I</h3><p>Access the full Fall 2026 publication</p></div>
+                <a href="/volume2-issue1.pdf" className="download-button" target="_blank" rel="noopener noreferrer">Read Full Issue</a>
               </div>
             </div>
           </details>

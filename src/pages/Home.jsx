@@ -19,7 +19,7 @@ function Home() {
             openness and inquiry.
           </p>
           <div className="btn-group">
-            <Link to="/publications" className="btn btn-primary">View Publications</Link>
+            <Link to="/publications" className="btn btn-primary">Read Fall 2026 Issue</Link>
             <Link to="/podcast" className="btn btn-secondary">Listen to Episode 3</Link>
           </div>
         </div>
