@@ -1,12 +1,11 @@
 import './Events.css'
 
-const upcomingEvent = {
+const pastEvent = {
   title: 'Beyond the Degree: Paths Into Law',
-  description: 'Join us for a conversation with attorneys about finding your path into law, navigating the profession, and how their South Asian identity shapes their experiences. All students are welcome!',
-  date: 'October 20',
+  description: 'On October 20, 2026, AAP hosted a virtual panel with South Asian attorneys. They shared how they found their way into law, what it’s been like to navigate the profession and how their South Asian identities have shaped their experiences.',
+  date: 'October 20, 2026',
   time: '6–7 p.m. ET',
   location: 'Virtual (Zoom)',
-  rsvpUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSfREC-4htIjCqiZnhy68UQJofXsTTPIyGPMaNJa5VjxBKuNXw/viewform?usp=dialog',
 }
 
 function Events() {
@@ -21,18 +20,16 @@ function Events() {
 
       <section className="events-content">
         <div className="container">
+          <h2>Past Events</h2>
           <article className="event-card">
-            <span className="event-label">Upcoming event</span>
-            <h2>{upcomingEvent.title}</h2>
-            <p>{upcomingEvent.description}</p>
+            <span className="event-label">Past event</span>
+            <h2>{pastEvent.title}</h2>
+            <p>{pastEvent.description}</p>
             <p className="event-timing">
-              Date: {upcomingEvent.date}<br />
-              Time: {upcomingEvent.time}<br />
-              Location: {upcomingEvent.location}
+              Date: {pastEvent.date}<br />
+              Time: {pastEvent.time}<br />
+              Location: {pastEvent.location}
             </p>
-            <a className="btn btn-primary event-rsvp" href={upcomingEvent.rsvpUrl} target="_blank" rel="noopener noreferrer">
-              RSVP
-            </a>
           </article>
         </div>
       </section>

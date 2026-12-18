@@ -16,15 +16,8 @@ function Authors() {
           {/* Submission CTA Box */}
           <div className="submission-cta">
             <div className="cta-icon">📬</div>
-            <h2>Ready to Submit?</h2>
-            <p>Share your interdisciplinary research with our community</p>
-            <a href="https://docs.google.com/forms/u/3/d/1jx-5D-VZ575I4-dD7ho8Pz6SNNsJJyIJ1iEzlgEGaws/edit?usp=forms_home&ouid=109912994738131654892&ths=true" target="_blank" rel="noopener noreferrer" className="cta-button">
-              Submit Your Manuscript
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
+            <h2>Winter 2027 submissions will open soon.</h2>
+            <p>In the meantime, please review our submission guidelines and check back here for the opening date and submission form.</p>
           </div>
 
           {/* Manuscript Requirements */}
@@ -72,7 +65,7 @@ function Authors() {
             <h2>Publication Timeline</h2>
           </div>
           <ul className="styled-list">
-            <li><strong>Spring Issue:</strong> Published in April</li>
+            <li><strong>Spring Issue:</strong> Published in June</li>
             <li><strong>Fall Issue:</strong> Published in December</li>
           </ul>
 

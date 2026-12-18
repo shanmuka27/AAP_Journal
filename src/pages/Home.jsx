@@ -20,7 +20,7 @@ function Home() {
           </p>
           <div className="btn-group">
             <Link to="/publications" className="btn btn-primary">View Publications</Link>
-            <Link to="/authors" className="btn btn-secondary">Submit Your Research</Link>
+            <Link to="/podcast" className="btn btn-secondary">Listen to Episode 3</Link>
           </div>
         </div>
       </section>
